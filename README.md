@@ -18,7 +18,7 @@ Site de demonstração inspirado em sites de informação sobre saúde, constru�
 
 ```bash
 # Clone o repositório
-git clone https://github.com/rafaelsanchez/vitawell.git
+git clone https://github.com/rafysanchez/kilocode.git
 
 # Entre no diretório
 cd vitawell
