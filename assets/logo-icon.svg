@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="VitaWell icon">
+  <defs>
+    <linearGradient id="gi" x1="0" x2="1">
+      <stop offset="0%" stop-color="#0aa3a3" />
+      <stop offset="100%" stop-color="#1f8dd6" />
+    </linearGradient>
+  </defs>
+  <rect rx="9" width="48" height="48" fill="url(#gi)"/>
+  <g transform="translate(8,10)" fill="#fff">
+    <circle cx="6" cy="6" r="3" />
+    <path d="M2 18c3-4 10-4 13 0" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40" role="img" aria-label="VitaWell logo dark">
+  <rect rx="8" width="40" height="40" fill="#0b1620"/>
+  <g transform="translate(6,8)" fill="#1f8dd6">
+    <circle cx="6" cy="6" r="3" />
+    <path d="M2 18c3-4 10-4 13 0" stroke="#1f8dd6" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  </g>
+  <text x="52" y="26" font-family="Merriweather, serif" font-size="16" fill="#e6f6f6">VitaWell</text>
+</svg>
